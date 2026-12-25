@@ -1,5 +1,5 @@
 // This file exports the fallback LeetCode data for use in the Leetcode.jsx component.
-// Last updated: 2026-12-22T02:06:59.100Z
+// Last updated: 2026-12-25T02:07:24.475Z
 const leetcodeFallbackData = [
   {
     "date": "2026-06-06",
